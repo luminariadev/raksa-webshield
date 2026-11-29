@@ -541,6 +541,12 @@ func toolDefinitions() []map[string]any {
 				"properties":           map[string]any{},
 				"additionalProperties": false,
 			},
+			"annotations": map[string]any{
+				"readOnlyHint":    true,
+				"destructiveHint": false,
+				"idempotentHint":  true,
+				"openWorldHint":   false,
+			},
 		},
 		{
 			"name":        "webshield_audit_headers",
@@ -557,6 +563,12 @@ func toolDefinitions() []map[string]any {
 				},
 				"additionalProperties": false,
 			},
+			"annotations": map[string]any{
+				"readOnlyHint":    true,
+				"destructiveHint": false,
+				"idempotentHint":  true,
+				"openWorldHint":   true,
+			},
 		},
 		{
 			"name":        "webshield_audit_csp",
@@ -571,6 +583,12 @@ func toolDefinitions() []map[string]any {
 				"required":             []string{"csp"},
 				"additionalProperties": false,
 			},
+			"annotations": map[string]any{
+				"readOnlyHint":    true,
+				"destructiveHint": false,
+				"idempotentHint":  true,
+				"openWorldHint":   false,
+			},
 		},
 		{
 			"name":        "webshield_audit_config",
@@ -584,6 +602,12 @@ func toolDefinitions() []map[string]any {
 					"policy_path":  map[string]any{"type": "string", "description": "Optional YAML/JSON suppression policy path."},
 				},
 				"additionalProperties": false,
+			},
+			"annotations": map[string]any{
+				"readOnlyHint":    true,
+				"destructiveHint": false,
+				"idempotentHint":  true,
+				"openWorldHint":   false,
 			},
 		},
 		{
@@ -602,6 +626,12 @@ func toolDefinitions() []map[string]any {
 				"required":             []string{"payload"},
 				"additionalProperties": false,
 			},
+			"annotations": map[string]any{
+				"readOnlyHint":    true,
+				"destructiveHint": false,
+				"idempotentHint":  true,
+				"openWorldHint":   false,
+			},
 		},
 		{
 			"name":        "webshield_audit_workspace",
@@ -614,6 +644,12 @@ func toolDefinitions() []map[string]any {
 				},
 				"required":             []string{"path"},
 				"additionalProperties": false,
+			},
+			"annotations": map[string]any{
+				"readOnlyHint":    true,
+				"destructiveHint": false,
+				"idempotentHint":  true,
+				"openWorldHint":   false,
 			},
 		},
 		{
@@ -629,6 +665,12 @@ func toolDefinitions() []map[string]any {
 				"required":             []string{"target"},
 				"additionalProperties": false,
 			},
+			"annotations": map[string]any{
+				"readOnlyHint":    true,
+				"destructiveHint": false,
+				"idempotentHint":  true,
+				"openWorldHint":   false,
+			},
 		},
 		{
 			"name":        "webshield_validate_custom_rules",
@@ -642,6 +684,12 @@ func toolDefinitions() []map[string]any {
 					"scope":        map[string]any{"type": "string", "description": "Optional evaluation scope: all (default), path, query, headers, or body."},
 				},
 				"additionalProperties": false,
+			},
+			"annotations": map[string]any{
+				"readOnlyHint":    true,
+				"destructiveHint": false,
+				"idempotentHint":  true,
+				"openWorldHint":   false,
 			},
 		},
 	}

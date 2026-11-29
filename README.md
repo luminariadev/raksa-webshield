@@ -4,6 +4,7 @@
 [![Release](https://github.com/luminariadev/raksa-webshield/actions/workflows/release.yml/badge.svg)](https://github.com/luminariadev/raksa-webshield/actions/workflows/release.yml)
 [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![Go](https://img.shields.io/badge/go-1.24%2B-00ADD8.svg)](https://go.dev/)
+[![Go Report Card](https://goreportcard.com/badge/github.com/luminariadev/raksa-webshield)](https://goreportcard.com/report/github.com/luminariadev/raksa-webshield)
 [![TypeScript](https://img.shields.io/badge/typescript-5.8%2B-3178C6.svg)](https://www.typescriptlang.org/)
 
 Polyglot enterprise web security defense toolkit combining a static **Go CLI, reverse-proxy WAF sidecar, and stdio MCP server (`raksa-webshield`)** with a zero-dependency **TypeScript sanitization, semantic SQLi/XSS analyzer, CSP nonce, rate limiter, and WAF middleware SDK (`@raksa/webshield`)**.

@@ -56,6 +56,26 @@ func TestMCPLifecycleToolsListRulesAndErrorCodes(t *testing.T) {
 	if len(tools) != 8 {
 		t.Fatalf("expected 8 MCP tools, got %d", len(tools))
 	}
+	for _, rawTool := range tools {
+		toolMap := rawTool.(map[string]any)
+		name := toolMap["name"].(string)
+		ann, ok := toolMap["annotations"].(map[string]any)
+		if !ok {
+			t.Fatalf("missing annotations map on %s", name)
+		}
+		wantOpen := name == "webshield_audit_headers"
+		for key, want := range map[string]bool{
+			"readOnlyHint":    true,
+			"destructiveHint": false,
+			"idempotentHint":  true,
+			"openWorldHint":   wantOpen,
+		} {
+			got, exists := ann[key].(bool)
+			if !exists || got != want {
+				t.Fatalf("tool %s annotation %s = (%v, %v), want (%v, true)", name, key, got, exists, want)
+			}
+		}
+	}
 
 	rulesText := res[4]["result"].(map[string]any)["content"].([]any)[0].(map[string]any)["text"].(string)
 	var rules []any
